@@ -1,3 +1,3 @@
-** Manual de Usuario
+## Manual de Usuario
 
-** Manual técnico
+## Manual técnico
