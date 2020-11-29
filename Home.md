@@ -8,5 +8,6 @@ El presente proyecto consiste en un servidor web programado en lenguaje Java, el
 ## Fuentes
 Para la creación del certificado utilizado para el protocolo HTTPS: https://www.sslshopper.com/article-how-to-create-a-self-signed-certificate-using-java-keytool.html
 
-Para la elaboración del servidor que utiliza HTTPS: * https://stackoverflow.com/questions/2308479/simple-java-https-server
-*https://www.codeproject.com/Tips/1043003/Create-a-Simple-Web-Server-in-Java-HTTPS-Server
+Para la elaboración del servidor que utiliza HTTPS:
+* https://stackoverflow.com/questions/2308479/simple-java-https-server
+* https://www.codeproject.com/Tips/1043003/Create-a-Simple-Web-Server-in-Java-HTTPS-Server
