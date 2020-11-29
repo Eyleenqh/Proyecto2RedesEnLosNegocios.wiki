@@ -1,5 +1,8 @@
 ## Descripción
+El presente proyecto consiste en un servidor web programado en lenguaje Java, el cual permite utilizar tanto el protocolo HTTP como el HTTPS, que tiene la capacidad de ofrecer tanto html como imágenes y CSS a un cliente que accede desde un navegador de manera local.
 
 ## Objetivos
+* Elaborar un servidor web mediante el uso del lenguaje de programación Java para brindar un cliente páginas html, imágenes y CSS.
+* Permitir la conexión, tanto con HTTP como con HTTPS, al servidor de manera local para cargar html, imágenes y CSS.
 
 ## Fuentes
