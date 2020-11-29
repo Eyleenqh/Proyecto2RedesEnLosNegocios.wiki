@@ -12,3 +12,9 @@ Para la creación del certificado utilizado para el protocolo HTTPS:
 Para la elaboración del servidor que utiliza HTTPS:
 * https://stackoverflow.com/questions/2308479/simple-java-https-server
 * https://www.codeproject.com/Tips/1043003/Create-a-Simple-Web-Server-in-Java-HTTPS-Server
+
+Para la elaboración del servidor que utiliza HTTP:
+* https://programacion.net/articulo/crear_un_servidor_http_simple_en_java_1059
+
+Para enviar los archivos al cliente:
+* https://ssaurel.medium.com/create-a-simple-http-web-server-in-java-3fc12b29d5fd
