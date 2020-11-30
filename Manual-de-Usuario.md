@@ -68,7 +68,7 @@ Usando Java keytool se va a crear un certificado autofirmado y así poder utiliz
 
 En el proyecto en la clase "ServidorHttps" debe cambiar la ruta del certificado, por el que se creo en los pasos anteriores.
 
-EN caso de que se decida cambiar el nombre de certificado o las contraseñas, deberá realizar los cambios en "ServidorHttps" para que utilice los nuevos datos.
+En caso de que se decida cambiar el nombre de certificado o las contraseñas, deberá realizar los cambios en "ServidorHttps" para que utilice los nuevos datos.
 
 ### Pasos para instalar y modificar el proyecto
 Primeramente se debe clonar este repositorio o bien, descargar el código comprimido.
