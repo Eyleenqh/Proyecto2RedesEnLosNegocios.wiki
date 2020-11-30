@@ -25,7 +25,7 @@ Para HTTPS:
 
 * En la dirección ingresada, también se le tiene que indicar el nombre de la página que se quiere ver.
 
-![Llamada al servidor](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/MuestraPaginas.PNG)
+![Llamada al servidor](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/MuestraPaginas.png)
 
 * Si en la dirección no se indica el archivo que se quiere ver, entonces se desplegara una página ya establecida por defecto.
 
@@ -33,7 +33,7 @@ Para HTTPS:
 
 * Desde un página ya enviada desde el servidor se puede redireccionar a otra, sin tener que ingresar la dirección.
 
-![Redirección de páginas](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/RedireccionDesdePagina.PNG)
+![Redirección de páginas](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/RedireccionDesdePagina.png)
 
 * En caso de que se indique una página y esta no existe, se desplegara una página indicando que no ha sido encontrada.
 
