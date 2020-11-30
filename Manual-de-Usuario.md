@@ -31,6 +31,10 @@ Para HTTPS:
 
 ![Página por defecto](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/paginaPorDefecto.PNG)
 
+* Desde un página ya enviada desde el servidor se puede redireccionar a otra, sin tener que ingresar la dirección.
+
+![Redirección de páginas](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/RedireccionDesdePagina.PNG)
+
 * En caso de que se indique una página y esta no existe, se desplegara una página indicando que no ha sido encontrada.
 
 ![Página no encontrada](https://github.com/Eyleenqh/Proyecto2RedesEnLosNegocios/blob/main/Img/PagNoExiste.PNG)
